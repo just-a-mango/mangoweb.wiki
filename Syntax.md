@@ -1,7 +1,5 @@
-<h1 align="center">Fox syntax</h1>
-
 ## Code examples
-
+Here are a few examples of what Fox's syntax looks like (and will look like(**some features are still WIP**))
 - Hello World:
 ```python
 print(Hello World)
