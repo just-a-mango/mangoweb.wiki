@@ -1,4 +1,5 @@
 ### Download & Installation
+**To 🚀get you started🚀, let's install Fox onto your computer!**\
 Downloading & Installing Fox should be fairly easy.\
 You can either do it manually, or "automatically".
 ### Manually
