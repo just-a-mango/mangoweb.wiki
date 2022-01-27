@@ -1,5 +1,5 @@
 ## Code examples
-Here are a few examples of what Fox's syntax looks like (and will look like(**some features are still WIP**))
+Here are a few examples of what Mango's syntax looks like/will look like (**VERY WIP**!)
 - Hello World:
 ```python
 print(Hello World)
@@ -32,25 +32,25 @@ my_function()
 ```
 And the list goes on...
 ## Arguments
-Fox supports arguments when executing it, among them are:\
- &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ***This executes the given .fox file(basically the same thing in Python as doing python myfile.py)***
+Mango supports arguments when executing it, among them are:\
+ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ***This executes the given .mango file(basically the same thing in Python as doing python myfile.py)***
 ```sh
-python fox.py -i <yourfile.fox>
-python fox.py --InputFile <yourfile.fox>
+mango -i <yourfile.mango>
+mango --InputFile <yourfile.mango>
 ```
-&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ***This checks the current Fox installation and prints the version***
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ***This checks the current Mango installation and prints the version***
 ```sh
-python fox.py -c
-python fox.py --CheckInstall
+mango -c
+mango --CheckInstall
 ```
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ***The -d argument means debug mode***
 ```sh
-python fox.py -i <yourfile.fox> -d
+mango -i <yourfile.mango> -d
 ```
 
 ## Making modules
-What I call modules are python files that are used to add functions. You can add one function per python file, and the name of the file defines the name of the function you want to add (for example, if you want to add a 'create' function, then create a python file named 'create.py' in the Modules folder, or, to give another example, if you want to add a function say(what_i_need_to_say), then create a python file in the Modules folder called 'say.py' and Fox will automatically recognise and call the file once the function is called)
-You can find a sample/example module [here](https://github.com/Just-A-Mango/fox/blob/main/Modules/example_module.py) or below:
+What I call modules are python files that are used to add functions. You can add one function per python file, and the name of the file defines the name of the function you want to add (for example, if you want to add a 'create' function, then create a python file named 'create.py' in the Modules folder, or, to give another example, if you want to add a function say(what_i_need_to_say), then create a python file in the Modules folder called 'say.py' and Mango will automatically recognize and call the file once the function is called)
+You can find a sample/example module [here](https://github.com/Just-A-Mango/mango/blob/main/Modules/example_module.py) or below:
 ```python
 #Put all your needed imports here
 # ⚠️ YOU MUST NOT REMOVE 'OS' ⚠️ 
